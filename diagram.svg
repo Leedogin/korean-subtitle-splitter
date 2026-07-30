@@ -1,0 +1,89 @@
+<svg width="900" height="760" viewBox="0 0 900 760" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans KR','Malgun Gothic',sans-serif">
+<rect width="900" height="760" fill="#FAFAF8"/>
+
+<text x="40" y="44" font-size="20" font-weight="700" fill="#222">한국어 자막, 어디서 끊고 어디서 붙이나</text>
+<text x="40" y="68" font-size="12.5" fill="#888">실제 생성된 자막 73개 실측 · 어절 단위 분석</text>
+
+<text x="40" y="112" font-size="13" font-weight="700" fill="#2a7d5f">1 · 어절이 최소 단위 — 조사와 어미는 앞말과 한 몸</text>
+
+<rect x="40" y="126" width="820" height="104" rx="8" fill="#eef7f2" stroke="#a8d5c2"/>
+
+<g font-size="16" font-weight="600" fill="#1f4a38">
+<rect x="60" y="146" width="112" height="38" rx="6" fill="#ffffff" stroke="#7fc4a8"/>
+<text x="116" y="170" text-anchor="middle">체중계</text>
+
+<rect x="180" y="146" width="94" height="38" rx="6" fill="#ffffff" stroke="#7fc4a8"/>
+<text x="227" y="170" text-anchor="middle">숫자와</text>
+
+<rect x="282" y="146" width="106" height="38" rx="6" fill="#ffffff" stroke="#7fc4a8"/>
+<text x="335" y="170" text-anchor="middle">잠버릇이</text>
+
+<rect x="396" y="146" width="72" height="38" rx="6" fill="#ffffff" stroke="#7fc4a8"/>
+<text x="432" y="170" text-anchor="middle">정말</text>
+
+<rect x="476" y="146" width="128" height="38" rx="6" fill="#ffffff" stroke="#7fc4a8"/>
+<text x="540" y="170" text-anchor="middle">이어지는지</text>
+
+<rect x="612" y="146" width="140" height="38" rx="6" fill="#ffffff" stroke="#7fc4a8"/>
+<text x="682" y="170" text-anchor="middle">헷갈리셨을</text>
+
+<rect x="760" y="146" width="82" height="38" rx="6" fill="#ffffff" stroke="#7fc4a8"/>
+<text x="801" y="170" text-anchor="middle">텐데요</text>
+</g>
+
+<text x="60" y="212" font-size="12" fill="#4a7565">박스 하나가 어절 하나 · 이 안은 절대 쪼개지 않는다 — 38자 / 7어절</text>
+
+<text x="40" y="272" font-size="13" font-weight="700" fill="#2a7d5f">2 · 끊는 지점 — 20곳 중 19곳이 어미 경계</text>
+
+<rect x="40" y="286" width="820" height="212" rx="8" fill="#ffffff" stroke="#dcdcd6"/>
+
+<g font-size="14.5">
+<text x="250" y="316" fill="#555" text-anchor="end">…듣고도</text>
+<text x="266" y="316" fill="#2a7d5f" font-weight="700" text-anchor="middle">‖</text>
+<text x="284" y="316" fill="#555">살이…</text>
+<text x="470" y="316" font-size="11.5" fill="#999">연결어미</text>
+
+<text x="250" y="346" fill="#555" text-anchor="end">…계셨나요?</text>
+<text x="266" y="346" fill="#2a7d5f" font-weight="700" text-anchor="middle">‖</text>
+<text x="284" y="346" fill="#555">체중계…</text>
+<text x="470" y="346" font-size="11.5" fill="#999">종결어미</text>
+
+<text x="250" y="376" fill="#555" text-anchor="end">…움직이는지</text>
+<text x="266" y="376" fill="#2a7d5f" font-weight="700" text-anchor="middle">‖</text>
+<text x="284" y="376" fill="#555">그리고…</text>
+<text x="470" y="376" font-size="11.5" fill="#999">전성어미 · 연결어는 다음 줄 첫머리</text>
+
+<text x="250" y="406" fill="#555" text-anchor="end">…눌러버립니다</text>
+<text x="266" y="406" fill="#2a7d5f" font-weight="700" text-anchor="middle">‖</text>
+<text x="284" y="406" fill="#555">그래서…</text>
+<text x="470" y="406" font-size="11.5" fill="#999">보조용언까지 한 덩어리로 유지</text>
+
+<text x="250" y="436" fill="#555" text-anchor="end">…1.32배였고</text>
+<text x="266" y="436" fill="#2a7d5f" font-weight="700" text-anchor="middle">‖</text>
+<text x="284" y="436" fill="#555">일주일에…</text>
+<text x="470" y="436" font-size="11.5" fill="#999">수량+단위는 같은 줄에</text>
+
+<text x="250" y="472" fill="#b03a3a" text-anchor="end">…수면</text>
+<text x="266" y="472" fill="#b03a3a" font-weight="700" text-anchor="middle">✗</text>
+<text x="284" y="472" fill="#b03a3a">중 호흡장애…</text>
+<text x="470" y="472" font-size="11.5" fill="#b03a3a">복합명사가 갈렸다 — 유일한 실패</text>
+</g>
+
+<rect x="40" y="512" width="820" height="72" rx="8" fill="#fdf0f0" stroke="#e0b0b0"/>
+<text x="60" y="540" font-size="12.5" fill="#8a3030">「수면 중 호흡장애」는 하나의 용어인데 띄어쓰기가 있어 어절 경계로 인식됐다</text>
+<text x="60" y="564" font-size="12.5" fill="#8a3030">대응 · 의존명사(중 · 때 · 대로 · 만큼 · 뿐)로 시작하는 어절은 앞 어절과 분리 금지</text>
+
+<text x="40" y="624" font-size="13" font-weight="700" fill="#2a7d5f">3 · 기준값 — 글자 수보다 어절 수가 실질 상한</text>
+
+<rect x="40" y="638" width="400" height="102" rx="8" fill="#f2f7f4" stroke="#a8d5c2"/>
+<text x="60" y="662" font-size="12" font-weight="700" fill="#2a7d5f">읽기 편함</text>
+<text x="60" y="688" font-size="14.5" fill="#333">2021년 메타분석에서 코를 고는</text>
+<text x="60" y="710" font-size="14.5" fill="#333">사람의 고혈압 위험은 1.32배였고</text>
+<text x="60" y="731" font-size="11.5" fill="#4a7565">45자 · 8어절 — 길지만 덩어리가 크다</text>
+
+<rect x="460" y="638" width="400" height="102" rx="8" fill="#faf4ee" stroke="#dcc0a0"/>
+<text x="480" y="662" font-size="12" font-weight="700" fill="#a06030">체감상 빡빡함</text>
+<text x="480" y="688" font-size="14.5" fill="#333">그래서 바로 누워 자거나 술을</text>
+<text x="480" y="710" font-size="14.5" fill="#333">마신 날 소리가 더 커집니다</text>
+<text x="480" y="731" font-size="11.5" fill="#8a6540">39자 · 10어절 — 짧은데 덩어리가 많다</text>
+</svg>
